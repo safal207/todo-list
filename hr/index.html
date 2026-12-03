@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#fff7e7">
+  <title>Первая неделя • Сделано</title>
+  <meta name="description" content="Интерактивный пример адаптации нового сотрудника без регистрации и реальных данных.">
+  <style>
+    :root{color-scheme:light;--paper:#fff7e7;--card:#fffdf7;--ink:#2c1922;--muted:#604a46;--line:#e7d4b9;--red:#a92e20;--sun:#ffd45f;--lime:#e0f58e;--focus:#6636a3;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0}
+    [hidden]{display:none!important}
+    a{color:inherit;text-underline-offset:.2em}
+    button,input{font:inherit}
+    button,a,input{touch-action:manipulation}
+    :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+    .shell{width:min(68rem,100% - 2rem);margin-inline:auto;padding-block:1.2rem 2.5rem}
+    .mast{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-block-end:1rem}
+    .brand{display:flex;align-items:center;gap:.55rem;font-size:1.55rem;font-weight:900;letter-spacing:-.05em}
+    .logo{display:grid;place-items:center;inline-size:2rem;block-size:2rem;border:2px solid var(--ink);border-radius:.7rem;background:var(--sun);transform:rotate(-6deg)}
+    .period{color:var(--red)}
+    .badge,.tag{font-size:.77rem;line-height:1.35;font-weight:850;letter-spacing:.07em;text-transform:uppercase}
+    .badge{padding:.37rem .65rem;background:#eadfff;border-radius:1rem}
+    .card{min-width:0;background:var(--card);border:2px solid var(--ink);border-radius:1.1rem;box-shadow:0 .25rem 0 var(--ink)}
+    .hero{position:relative;padding:clamp(1rem,4vw,2.4rem);background:var(--sun)}
+    h1,h2,h3,p{margin:0}
+    h1{max-width:16ch;margin:.4rem 0 .65rem;font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;letter-spacing:-.055em}
+    h2{font-size:clamp(1.25rem,3vw,1.55rem);line-height:1.18}
+    h3{font-size:1.04rem}
+    .hero p:last-child{max-width:65ch}
+    .layout{display:grid;grid-template-columns:1fr 1.65fr;gap:1rem;margin-block-start:1rem;align-items:start}
+    .board,.side{padding:clamp(.85rem,3vw,1.45rem)}
+    .steps{padding:0;margin:0;list-style:none}
+    .phase{padding-block:.95rem .15rem}
+    .phase+.phase{border-top:1px solid var(--line);margin-block-start:.7rem}
+    .phase-title{margin-block-end:.35rem;color:var(--red)}
+    .task{display:grid;grid-template-columns:1.4rem minmax(0,1fr);align-items:start;gap:.7rem;min-height:2.9rem;padding:.58rem .45rem;border-radius:.65rem;cursor:pointer}
+    .task:hover,.task:focus-within{background:#fff0d0}
+    .task input{width:1.25rem;height:1.25rem;margin:.11rem 0 0;accent-color:#4b6b27}
+    .task span span{display:block;color:var(--muted);font-size:.88rem}
+    .task:has(:checked) strong{text-decoration:line-through;text-decoration-thickness:1px}
+    .side{background:#fff4d7}
+    .meter{display:flex;align-items:baseline;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+    output{font-size:1.15rem;font-weight:900}
+    progress{display:block;width:100%;height:.95rem;margin:.6rem 0 .9rem;accent-color:#4b6b27}
+    .next{padding:.75rem .85rem;background:var(--lime);border-radius:.65rem;color:var(--ink)}
+    .next p{margin-block-start:.15rem;min-height:3em;font-weight:650}
+    .side .small{margin-block-start:.85rem}
+    .small{font-size:.87rem;color:var(--muted)}
+    .reset,.secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-block-start:.5rem}
+    .reset{padding:.4rem .8rem;background:var(--card);border:1.5px solid var(--ink);border-radius:.6rem;color:var(--ink);font-weight:750;cursor:pointer}
+    .reset:disabled{opacity:.62;cursor:default}
+    .foot{margin-block-start:1.15rem;padding:.2rem .15rem}
+    .foot strong{color:var(--ink)}
+    noscript{display:block;margin-block:1rem;padding:.7rem;border:2px solid var(--ink);border-radius:.6rem}
+    @media(max-width:44rem){.layout{grid-template-columns:1fr}.next p{min-height:0}}
+    @media(max-width:23rem){.shell{width:calc(100% - 1.15rem)}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="mast">
+      <div class="brand"><span class="logo" aria-hidden="true">✓</span><span>Сделано<span class="period">.</span></span></div>
+      <span class="badge">Демо для HR</span>
+    </header>
+    <section class="hero card" aria-labelledby="title">
+      <p class="tag">Оффер принят · маршрут новичка</p>
+      <h1 id="title">Первая неделя без «а что дальше?»</h1>
+      <p>Покажите новичку, что сделать до выхода, в первый день и к концу недели. Поставьте любую галочку и посмотрите, как меняется прогресс и следующий шаг.</p>
+    </section>
+    <noscript>Чек-лист можно прочитать без JavaScript. Для изменения прогресса включите JavaScript в браузере.</noscript>
+    <div class="layout">
+      <aside class="side card" aria-labelledby="progress-title">
+        <div class="meter">
+          <h2 id="progress-title">Прогресс</h2>
+          <output id="count" aria-label="Выполнено шагов" for="start access buddy first review">0 из 5</output>
+        </div>
+        <progress id="progress" aria-labelledby="progress-title" max="5" value="0">0 из 5</progress>
+        <div class="next">
+          <h3 id="next-title">Следующий шаг</h3>
+          <p id="next">Уточнить время и формат первого дня</p>
+        </div>
+        <p class="small" id="storage">Демо сохраняет только отметки у вас в браузере.</p>
+        <button type="button" class="reset" id="reset" disabled>Начать заново</button>
+      </aside>
+      <section class="board card" aria-labelledby="tasks-title">
+        <h2 id="tasks-title">Чек-лист новичка</h2>
+        <div class="phase">
+          <h3 class="phase-title">До выхода</h3>
+          <ul class="steps">
+            <li><label class="task"><input type="checkbox" disabled id="start" autocomplete="off"><span><strong>Уточнить время и формат первого дня</strong><span>Где встречаемся и к кому обратиться при вопросах.</span></span></label></li>
+            <li><label class="task"><input type="checkbox" disabled id="access" autocomplete="off"><span><strong>Получить инструкции по рабочим доступам</strong><span>Демо не просит вводить логины или пароли.</span></span></label></li>
+          </ul>
+        </div>
+        <div class="phase">
+          <h3 class="phase-title">Первый день</h3>
+          <ul class="steps">
+            <li><label class="task"><input type="checkbox" disabled id="buddy" autocomplete="off"><span><strong>Познакомиться с наставником</strong><span>Короткий созвон и договорённость, где задавать вопросы.</span></span></label></li>
+            <li><label class="task"><input type="checkbox" disabled id="first" autocomplete="off"><span><strong>Выполнить первую небольшую задачу</strong><span>Вместе с наставником проверить, что всё получилось.</span></span></label></li>
+          </ul>
+        </div>
+        <div class="phase">
+          <h3 class="phase-title">Конец недели</h3>
+          <ul class="steps">
+            <li><label class="task"><input type="checkbox" disabled id="review" autocomplete="off"><span><strong>Подвести итоги недели с наставником</strong><span>Что понятно, где остались вопросы и что делать дальше.</span></span></label></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <footer class="foot">
+      <p class="small"><strong>Это пример, а не система оценки сотрудников.</strong> Здесь нет профилей, кабинета HR, командной синхронизации, форм для реальных данных и отправки отметок.</p>
+      <p><a class="secondary" href="https://safal207.github.io/todo-list/">Открыть основной «Сделано»</a></p>
+    </footer>
+  </main>
+  <script>
+    "use strict";
+    const key = "sdelano.hr-demo.first-week.v1";
+    const tasks = [...document.querySelectorAll(".task input")];
+    const count = document.querySelector("#count");
+    const meter = document.querySelector("#progress");
+    const nextTitle = document.querySelector("#next-title");
+    const next = document.querySelector("#next");
+    const storageNote = document.querySelector("#storage");
+    const reset = document.querySelector("#reset");
+
+    function render() {
+      const completed = tasks.filter(task => task.checked).length;
+      const nextTask = tasks.find(task => !task.checked);
+      count.value = completed + " из " + tasks.length;
+      meter.value = completed;
+      meter.textContent = count.value;
+      nextTitle.textContent = nextTask ? "Следующий шаг" : "Сделано!";
+      next.textContent = nextTask
+        ? nextTask.closest(".task").querySelector("strong").textContent
+        : "Все шаги первой недели отмечены.";
+      reset.disabled = completed === 0;
+    }
+
+    function showStorageFallback() {
+      storageNote.textContent = "Отметки доступны до закрытия или обновления этой страницы.";
+    }
+
+    function save() {
+      try {
+        localStorage.setItem(key, JSON.stringify(tasks.filter(task => task.checked).map(task => task.id)));
+        storageNote.textContent = "Демо сохраняет только отметки у вас в браузере.";
+      } catch {
+        showStorageFallback();
+      }
+    }
+
+    let checked = [];
+    try {
+      const stored = JSON.parse(localStorage.getItem(key) || "[]");
+      if (Array.isArray(stored)) checked = stored;
+    } catch {
+      showStorageFallback();
+    }
+
+    for (const task of tasks) {
+      task.checked = checked.includes(task.id);
+      task.disabled = false;
+      task.addEventListener("change", () => { save(); render(); });
+    }
+
+    reset.addEventListener("click", () => {
+      for (const task of tasks) task.checked = false;
+      save();
+      tasks[0].focus();
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
